@@ -1,0 +1,28 @@
+.root {
+    -fx-font-family: "Segoe UI";
+}
+
+.label {
+    -fx-font-size: 14px;
+}
+
+.button {
+    -fx-background-color: #4285f4;
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+    -fx-padding: 6 12;
+}
+
+.button:hover {
+    -fx-background-color: #3367d6;
+}
+
+.text-field, .password-field {
+    -fx-pref-width: 180px;
+    -fx-padding: 5;
+}
+
+.table-view {
+    -fx-border-color: #ddd;
+    -fx-border-radius: 5;
+}
